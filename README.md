@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="/images/flavicon.png" width="130" alt="APOLLON Logo">
+  <img src="./flavicon.png" width="130" alt="APOLLON Logo">
 
   <h1>APOLLON</h1>
   <h3>Your Personal AI Operating Environment</h3>
@@ -127,7 +127,7 @@ APOLLON is being developed with three main principles:
 
 <div align="center">
 
-  <img src="./images/flavicon.png" width="65" alt="APOLLON">
+  <img src="./flavicon.png" width="65" alt="APOLLON">
 
   <h2>APOLLON</h2>
 
