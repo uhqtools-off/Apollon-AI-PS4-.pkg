@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./images/flavicon.png" width="130" alt="APOLLON Logo">
+  <img src="/images/flavicon.png" width="130" alt="APOLLON Logo">
 
   <h1>APOLLON</h1>
   <h3>Your Personal AI Operating Environment</h3>
