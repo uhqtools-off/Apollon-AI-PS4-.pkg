@@ -18,7 +18,7 @@
 
   <p>
     <a href="#about">About</a> •
-    <a href="#features">Features</a> •
+    <a href="https://discord.gg/ny8nUNW9Cz">Discord</a> •
     <a href="#technology">Technology</a> •
     <a href="#roadmap">Roadmap</a>
   </p>
